@@ -1,1 +1,1 @@
-Sayı tahmin oyunu
+Sayı tahmin  oyunu
